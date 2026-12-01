@@ -1,5 +1,5 @@
 # Boxed
-> Boxed is a calm Shikaku logic puzzle game for iPhone (iOS 17+), in English and Arabic, by Mohamed ElZoghbi (ZaPlatform, Egypt). Split the grid into boxes so each box holds one number equal to its area. Free with ads; a one-time "Remove ads" purchase. No account.
+> Boxed is a calm Shikaku logic puzzle game for iPhone (iOS 17+) and Android (8.0+), in English and Arabic, by Mohamed ElZoghbi (ZaPlatform, Egypt). Split the grid into boxes so each box holds one number equal to its area. Free with ads; a one-time "Remove ads" purchase. No account.
 
 ## Pages
 - [Boxed (English)](https://boxed.zaplatform.com/): what Shikaku is, rules, tips, modes, price, FAQ, support
@@ -14,9 +14,10 @@
 - Time trial: three minutes
 - Every board has exactly one solution
 - Shape traps on Hard and Expert boards
-- Plays offline: every board is made on the iPhone; only ads and the purchase need a connection
-- Language: English and Arabic; follows the iPhone's language, switchable in Settings
-- iPhone only (iOS 17 or later); iPad isn't supported; Android is coming later
+- Plays offline: every board is made on the phone; only ads and the purchase need a connection
+- Language: English and Arabic; follows the phone's language, switchable in Settings
+- iPhone (iOS 17 or later) and Android phones (Android 8.0 or later); iPad isn't supported
 - Progress stays on the device; no account
 - App Store: https://apps.apple.com/app/id6823661590
+- Google Play: https://play.google.com/store/apps/details?id=com.zaplatform.boxed
 - Contact: zaplatform@gmail.com
